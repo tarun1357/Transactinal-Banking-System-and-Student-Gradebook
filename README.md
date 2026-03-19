@@ -2,16 +2,25 @@
 
 This directory contains the completed source code, JAR artifacts, and comprehensive documentation for both the Bank Account Management System (Assignment 1) and the Student Gradebook System (Assignment 2).
 
-## Quick Start
-You don't need compilation tools to test the functionality. Both systems have been pre-packaged as executable JARs.
+## Quick Start (How to Run Locally)
 
+You don't need compilation tools like Maven or Gradle to test the functionality. Both systems have been pre-packaged as executable JARs.
+
+> **Note on Java**: You must have Java 17+ installed. If you get a "Unable to locate a Java Runtime" error on Mac, ensure your terminal is loaded with the correct path (e.g., run `source ~/.zshrc` if we just installed it via Homebrew).
+
+### 1. Run the Bank System Demo
+Navigate to the root of the project in your terminal and execute:
 ```bash
-# To run the Bank System demo
 java -jar assignment1-bank/bank-system.jar
+```
 
-# To run the Gradebook System demo
+### 2. Run the Gradebook System Demo
+Navigate to the root of the project in your terminal and execute:
+```bash
 java -jar assignment2-gradebook/gradebook-system.jar
 ```
+
+---
 
 ## Documentation
 
